@@ -2919,18 +2919,18 @@ engines:
   #   categories: [vector]
   #   disable: false
 
-  - name: legal wires
-    engine: xpath
-    paging: true
-    search_url: https://legal-wires.com/?s={query}
-    results_xpath: '//div[@class="post-box"]'
-    title_xpath: './/div[@class="post-details"]//a'
-    url_xpath: './/div[@class="post-details"]//a/@href'
-    content_xpath: './/div[@class="post-details"]//p' 
-    disabled: false
-    timeout: 10.0
-    categories: [law]
-    shortcut: lw
+  # - name: legal wires
+  #   engine: xpath
+  #   paging: true
+  #   search_url: https://legal-wires.com/?s={query}
+  #   results_xpath: '//div[@class="post-box"]'
+  #   title_xpath: './/div[@class="post-details"]//a'
+  #   url_xpath: './/div[@class="post-details"]//a/@href'
+  #   content_xpath: './/div[@class="post-details"]//p' 
+  #   disabled: false
+  #   timeout: 10.0
+  #   categories: [law]
+  #   shortcut: lw
 
   #########################################################
   
@@ -2948,18 +2948,18 @@ engines:
   #   shortcut: nda
   #   categories: [law]
 
-  - name: nishithdesai
-    engine: xpath
-    paging: true
-    search_url: https://www.nishithdesai.com/DefaultSearch?q={query}
-    results_xpath: '//div[@class="gs-webResult gs-result"]'
-    title_xpath: './/div[contains(@class, "gs-title")][1]/a'
-    url_xpath: './/div[contains(@class, "gs-title")][1]/a/@href'
-    content_xpath: './/div[contains(@class, "gs-snippet")]'
-    shortcut: nda
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: nishithdesai
+  #   engine: xpath
+  #   paging: true
+  #   search_url: https://www.nishithdesai.com/DefaultSearch?q={query}
+  #   results_xpath: '//div[@class="gs-webResult gs-result"]'
+  #   title_xpath: './/div[contains(@class, "gs-title")][1]/a'
+  #   url_xpath: './/div[contains(@class, "gs-title")][1]/a/@href'
+  #   content_xpath: './/div[contains(@class, "gs-snippet")]'
+  #   shortcut: nda
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
 
   # - name: cyrilshroff
@@ -2975,84 +2975,84 @@ engines:
   #   timeout: 20.0
   #   disabled: false
 
-  - name: cyrilshroff
-    engine: xpath
-    paging: true
-    search_url: https://www.cyrilshroff.com/?s={query}
-    results_xpath: '//div[@class="col-xs-12 border border-reverse"]'
-    title_xpath: './/h2/a'
-    url_xpath: './/h2/a/@href'
-    content_xpath: './/p'
-    shortcut: cyrilshroff
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: cyrilshroff
+  #   engine: xpath
+  #   paging: true
+  #   search_url: https://www.cyrilshroff.com/?s={query}
+  #   results_xpath: '//div[@class="col-xs-12 border border-reverse"]'
+  #   title_xpath: './/h2/a'
+  #   url_xpath: './/h2/a/@href'
+  #   content_xpath: './/p'
+  #   shortcut: cyrilshroff
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
-  - name: nlsir
-    engine: xpath
-    paging: false
-    search_url: https://www.nlsir.com/advance-articles
-    results_xpath: '//div[@data-mesh-id="comp-ls4kaqc8inlineContent-gridContainer"]'
-    title_xpath: './/div[contains(@class, "wixui-rich-text")]//p[1]//span//span'
-    url_xpath: './/iframe/@src'
-    content_xpath: './/div[contains(@class, "wixui-rich-text")]//p[2]//span//span'
-    shortcut: nlsir
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: nlsir
+  #   engine: xpath
+  #   paging: false
+  #   search_url: https://www.nlsir.com/advance-articles
+  #   results_xpath: '//div[@data-mesh-id="comp-ls4kaqc8inlineContent-gridContainer"]'
+  #   title_xpath: './/div[contains(@class, "wixui-rich-text")]//p[1]//span//span'
+  #   url_xpath: './/iframe/@src'
+  #   content_xpath: './/div[contains(@class, "wixui-rich-text")]//p[2]//span//span'
+  #   shortcut: nlsir
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
-  - name: azbpartners
-    engine: xpath
-    paging: false
-    search_url: https://www.azbpartners.com/?s={query}&submit=Search
-    results_xpath: '//div[@class="search-blk"]'
-    title_xpath: './/a/h3'
-    url_xpath: './/a/@href'
-    content_xpath: './/p'
-    shortcut: azb
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: azbpartners
+  #   engine: xpath
+  #   paging: false
+  #   search_url: https://www.azbpartners.com/?s={query}&submit=Search
+  #   results_xpath: '//div[@class="search-blk"]'
+  #   title_xpath: './/a/h3'
+  #   url_xpath: './/a/@href'
+  #   content_xpath: './/p'
+  #   shortcut: azb
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
-  - name: amsshardul
-    engine: xpath
-    paging: false
-    search_url: https://www.amsshardul.com/?s={query}
-    results_xpath: '//div[@class="col-md-8"]'
-    title_xpath: './/h3[@class="search-post-title"]'
-    url_xpath: './/div[@class="read"]/a/@href'
-    content_xpath: './/div[@class="description"]'
-    shortcut: sams
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: amsshardul
+  #   engine: xpath
+  #   paging: false
+  #   search_url: https://www.amsshardul.com/?s={query}
+  #   results_xpath: '//div[@class="col-md-8"]'
+  #   title_xpath: './/h3[@class="search-post-title"]'
+  #   url_xpath: './/div[@class="read"]/a/@href'
+  #   content_xpath: './/div[@class="description"]'
+  #   shortcut: sams
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
-  - name: mondaq
-    engine: xpath
-    paging: false
-    search_url: https://www.mondaq.com/Search?q={query}
-    results_xpath: '//article[contains(@class, "articlePanel")]'
-    title_xpath: './/div[contains(@class, "articlePanel-title")]'
-    url_xpath: './/a[contains(@class, "articlePanel-link")]/@href'
-    content_xpath: './/div[contains(@class, "articlePanel-summary")]'
-    published_date_xpath: './/div[contains(@class, "articlePanel-tagLine")]'
-    shortcut: mondaq
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: mondaq
+  #   engine: xpath
+  #   paging: false
+  #   search_url: https://www.mondaq.com/Search?q={query}
+  #   results_xpath: '//article[contains(@class, "articlePanel")]'
+  #   title_xpath: './/div[contains(@class, "articlePanel-title")]'
+  #   url_xpath: './/a[contains(@class, "articlePanel-link")]/@href'
+  #   content_xpath: './/div[contains(@class, "articlePanel-summary")]'
+  #   published_date_xpath: './/div[contains(@class, "articlePanel-tagLine")]'
+  #   shortcut: mondaq
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
-  - name: clpr
-    engine: xpath
-    paging: false
-    search_url: https://clpr.org.in/?s={query}
-    results_xpath: '//div[@class="search-results"]/article'
-    title_xpath: './/h2[@class="entry-title"]/a'
-    url_xpath: './/h2[@class="entry-title"]/a/@href'
-    content_xpath: './/div[@class="entry-summary"]/p'
-    shortcut: clpr
-    categories: [law]
-    timeout: 20.0
-    disabled: false
+  # - name: clpr
+  #   engine: xpath
+  #   paging: false
+  #   search_url: https://clpr.org.in/?s={query}
+  #   results_xpath: '//div[@class="search-results"]/article'
+  #   title_xpath: './/h2[@class="entry-title"]/a'
+  #   url_xpath: './/h2[@class="entry-title"]/a/@href'
+  #   content_xpath: './/div[@class="entry-summary"]/p'
+  #   shortcut: clpr
+  #   categories: [law]
+  #   timeout: 20.0
+  #   disabled: false
 
   # - name: vidhi
   #   engine: xpath
@@ -3066,214 +3066,214 @@ engines:
   #   timeout: 20.0
   #   disabled: false
 
-  - name: nlsrepo
-    engine: xpath
-    search_url: https://repository.nls.ac.in/do/search/?q={query}&start=0&context=1&facet=
-    results_xpath: '//div[contains(@class, "result") and contains(@class, "query")]'
-    title_xpath: './/span[@class="title"]/a/text()'
-    url_xpath: './/span[@class="title"]/a/@href'
-    content_xpath: 'normalize-space(.//span[@class="author"])'
-    published_date_xpath: 'normalize-space(.//span[@class="year"]/strong/text())'
-    categories: [law]
-    shortcut: nls
-    paging: false
-    timeout: 20.0
-    disabled: false
+  # - name: nlsrepo
+  #   engine: xpath
+  #   search_url: https://repository.nls.ac.in/do/search/?q={query}&start=0&context=1&facet=
+  #   results_xpath: '//div[contains(@class, "result") and contains(@class, "query")]'
+  #   title_xpath: './/span[@class="title"]/a/text()'
+  #   url_xpath: './/span[@class="title"]/a/@href'
+  #   content_xpath: 'normalize-space(.//span[@class="author"])'
+  #   published_date_xpath: 'normalize-space(.//span[@class="year"]/strong/text())'
+  #   categories: [law]
+  #   shortcut: nls
+  #   paging: false
+  #   timeout: 20.0
+  #   disabled: false
 
-  - name: pudr
-    engine: xpath
-    search_url: https://www.pudr.org/?s={query}&posttype_search=post,page,project,publications,press-statements,letters,newsletter,prison_project
-    results_xpath: '//article[contains(@class, "et_pb_post")]'
-    title_xpath: './/h2[@class="entry-title"]/a/text()'
-    url_xpath: './/h2[@class="entry-title"]/a/@href'
-    content_xpath: 'normalize-space(string(./p[2]))'
-    published_date_xpath: 'normalize-space(.//p[@class="post-meta"]/span[@class="published"]/text())'
-    categories: [law]
-    shortcut: pudr
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: pudr
+  #   engine: xpath
+  #   search_url: https://www.pudr.org/?s={query}&posttype_search=post,page,project,publications,press-statements,letters,newsletter,prison_project
+  #   results_xpath: '//article[contains(@class, "et_pb_post")]'
+  #   title_xpath: './/h2[@class="entry-title"]/a/text()'
+  #   url_xpath: './/h2[@class="entry-title"]/a/@href'
+  #   content_xpath: 'normalize-space(string(./p[2]))'
+  #   published_date_xpath: 'normalize-space(.//p[@class="post-meta"]/span[@class="published"]/text())'
+  #   categories: [law]
+  #   shortcut: pudr
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: ikigailaw
-    engine: xpath
-    search_url: https://www.ikigailaw.com/writings?action=search&pg=0&Title={query}
-    results_xpath: '//article[contains(@class, "post")]'
-    title_xpath: './/div[@class="title"]/h3/text()'
-    url_xpath: './a[@class="inner-grid"]/@href'
-    content_xpath: 'concat("Category: ", normalize-space(.//div[@class="attributes"]/div[2]/span/text()))'
-    published_date_xpath: 'normalize-space(.//div[@class="meta"]/div[@class="date"]/text())'
-    categories: [law]
-    shortcut: ikigai
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: ikigailaw
+  #   engine: xpath
+  #   search_url: https://www.ikigailaw.com/writings?action=search&pg=0&Title={query}
+  #   results_xpath: '//article[contains(@class, "post")]'
+  #   title_xpath: './/div[@class="title"]/h3/text()'
+  #   url_xpath: './a[@class="inner-grid"]/@href'
+  #   content_xpath: 'concat("Category: ", normalize-space(.//div[@class="attributes"]/div[2]/span/text()))'
+  #   published_date_xpath: 'normalize-space(.//div[@class="meta"]/div[@class="date"]/text())'
+  #   categories: [law]
+  #   shortcut: ikigai
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: nujslawreview
-    engine: xpath
-    search_url: https://nujslawreview.org/?s={query}&submit=Search
-    results_xpath: '//div[contains(@class, "post-inner-content")]'
-    title_xpath: './/h2[@class="entry-title"]/a/text()'
-    url_xpath: './/h2[@class="entry-title"]/a/@href'
-    content_xpath: 'normalize-space(.//div[@class="entry-summary"]/p[1]/text())'
-    published_date_xpath: 'normalize-space(.//span[@class="posted-on"]/a/time[@class="entry-date published"]/@datetime)'
-    categories_xpath: './/li[contains(@class, "cat-item")]/a/text()'
-    shortcut: nujs
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: nujslawreview
+  #   engine: xpath
+  #   search_url: https://nujslawreview.org/?s={query}&submit=Search
+  #   results_xpath: '//div[contains(@class, "post-inner-content")]'
+  #   title_xpath: './/h2[@class="entry-title"]/a/text()'
+  #   url_xpath: './/h2[@class="entry-title"]/a/@href'
+  #   content_xpath: 'normalize-space(.//div[@class="entry-summary"]/p[1]/text())'
+  #   published_date_xpath: 'normalize-space(.//span[@class="posted-on"]/a/time[@class="entry-date published"]/@datetime)'
+  #   categories_xpath: './/li[contains(@class, "cat-item")]/a/text()'
+  #   shortcut: nujs
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: nlujlawreview
-    engine: xpath
-    search_url: https://nlujlawreview.in/?s={query}
-    results_xpath: '//div[contains(@class, "card-content")]'
-    title_xpath: './/h2[@class="entry-title"]/a/text()'
-    url_xpath: './/h2[@class="entry-title"]/a/@href'
-    content_xpath: 'normalize-space(.//div[contains(@class, "entry-excerpt")]/text())'
-    published_date_xpath: 'normalize-space(.//time[@class="published"]/@datetime)'
-    categories_xpath: './/div[contains(@class, "entry-categories")]//a/text()'
-    shortcut: nluj
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: nlujlawreview
+  #   engine: xpath
+  #   search_url: https://nlujlawreview.in/?s={query}
+  #   results_xpath: '//div[contains(@class, "card-content")]'
+  #   title_xpath: './/h2[@class="entry-title"]/a/text()'
+  #   url_xpath: './/h2[@class="entry-title"]/a/@href'
+  #   content_xpath: 'normalize-space(.//div[contains(@class, "entry-excerpt")]/text())'
+  #   published_date_xpath: 'normalize-space(.//time[@class="published"]/@datetime)'
+  #   categories_xpath: './/div[contains(@class, "entry-categories")]//a/text()'
+  #   shortcut: nluj
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: jglr
-    engine: xpath
-    search_url: https://jgu.edu.in/jgls/jglr/?s={query}
-    results_xpath: '//div[contains(@class, "blog-items")]'
-    title_xpath: './/h2[@class="entry-title"]/a/text()'
-    url_xpath: './/h2[@class="entry-title"]/a/@href'
-    content_xpath: 'normalize-space(.//div[@class="blog-exercpt"]/p/text())'
-    published_date_xpath: 'substring-before(substring-after(.//h2[@class="entry-title"]/a/text(), "Issue "), ",")'
-    shortcut: jglr
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: jglr
+  #   engine: xpath
+  #   search_url: https://jgu.edu.in/jgls/jglr/?s={query}
+  #   results_xpath: '//div[contains(@class, "blog-items")]'
+  #   title_xpath: './/h2[@class="entry-title"]/a/text()'
+  #   url_xpath: './/h2[@class="entry-title"]/a/@href'
+  #   content_xpath: 'normalize-space(.//div[@class="blog-exercpt"]/p/text())'
+  #   published_date_xpath: 'substring-before(substring-after(.//h2[@class="entry-title"]/a/text(), "Issue "), ",")'
+  #   shortcut: jglr
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: dsklegal
-    engine: xpath
-    search_url: https://dsklegal.com/?s={query}&asl_active=1&p_asl_data=1&customset[]=post&asl_gen[]=excerpt&asl_gen[]=content&asl_gen[]=title&qtranslate_lang=0&filters_initial=1&filters_changed=0
-    results_xpath: '//a[@rel="bookmark"]'
-    title_xpath: './/h2[@class="post-title"]/text()'
-    url_xpath: './@href'
-    content_xpath: 'normalize-space(.//h2[@class="post-title"]/text())'
-    shortcut: dsk
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: dsklegal
+  #   engine: xpath
+  #   search_url: https://dsklegal.com/?s={query}&asl_active=1&p_asl_data=1&customset[]=post&asl_gen[]=excerpt&asl_gen[]=content&asl_gen[]=title&qtranslate_lang=0&filters_initial=1&filters_changed=0
+  #   results_xpath: '//a[@rel="bookmark"]'
+  #   title_xpath: './/h2[@class="post-title"]/text()'
+  #   url_xpath: './@href'
+  #   content_xpath: 'normalize-space(.//h2[@class="post-title"]/text())'
+  #   shortcut: dsk
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: jsalaw
-    engine: xpath
-    search_url: https://www.jsalaw.com/?s={query}&post_type=
-    results_xpath: '//ul[contains(@class, "main-li")]/li'
-    title_xpath: './/figcaption/a/h4/text()'
-    url_xpath: './/figcaption/a/@href'
-    content_xpath: 'normalize-space(.//figcaption/p/text())'
-    shortcut: jsa
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: jsalaw
+  #   engine: xpath
+  #   search_url: https://www.jsalaw.com/?s={query}&post_type=
+  #   results_xpath: '//ul[contains(@class, "main-li")]/li'
+  #   title_xpath: './/figcaption/a/h4/text()'
+  #   url_xpath: './/figcaption/a/@href'
+  #   content_xpath: 'normalize-space(.//figcaption/p/text())'
+  #   shortcut: jsa
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: lawasia
-    engine: xpath
-    search_url: https://law.asia/?s={query}&orderby=&submit=Search&lang=en&category_name=
-    results_xpath: '//div[contains(@class, "td_module_11")]'
-    title_xpath: './/h3[@class="entry-title td-module-title"]/a/text()'
-    url_xpath: './/h3[@class="entry-title td-module-title"]/a/@href'
-    content_xpath: 'normalize-space(.//div[contains(@class, "td-excerpt")]/text())'
-    shortcut: lawasia
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: lawasia
+  #   engine: xpath
+  #   search_url: https://law.asia/?s={query}&orderby=&submit=Search&lang=en&category_name=
+  #   results_xpath: '//div[contains(@class, "td_module_11")]'
+  #   title_xpath: './/h3[@class="entry-title td-module-title"]/a/text()'
+  #   url_xpath: './/h3[@class="entry-title td-module-title"]/a/@href'
+  #   content_xpath: 'normalize-space(.//div[contains(@class, "td-excerpt")]/text())'
+  #   shortcut: lawasia
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: nlsrepoin
-    engine: xpath
-    search_url: https://repository.nls.ac.in/do/search/?q={query}&start=0&context=1&facet=
-    results_xpath: '//div[contains(@class, "result query")]'
-    title_xpath: './/span[@class="title"]/a/text()'
-    url_xpath: './/span[@class="title"]/a/@href'
-    content_xpath: 'concat("Author: ", normalize-space(.//span[@class="author"]/strong/text()), " | Published in: ", normalize-space(.//span[@class="pub"]/a/text()), " | Date: ", normalize-space(.//p[@class="grid_2 fr"]/span[@class="year"]/strong/text()))'
-    shortcut: nlsin
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: nlsrepoin
+  #   engine: xpath
+  #   search_url: https://repository.nls.ac.in/do/search/?q={query}&start=0&context=1&facet=
+  #   results_xpath: '//div[contains(@class, "result query")]'
+  #   title_xpath: './/span[@class="title"]/a/text()'
+  #   url_xpath: './/span[@class="title"]/a/@href'
+  #   content_xpath: 'concat("Author: ", normalize-space(.//span[@class="author"]/strong/text()), " | Published in: ", normalize-space(.//span[@class="pub"]/a/text()), " | Date: ", normalize-space(.//p[@class="grid_2 fr"]/span[@class="year"]/strong/text()))'
+  #   shortcut: nlsin
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: liiofindia
-    engine: xpath
-    search_url: http://www.liiofindia.org/cgi-bin/sinosrch.cgi?meta=/liiofindia&query={query}&method=auto&mask_world=:liiofindia:&mask_path=+
-    results_xpath: '//li/p'
-    title_xpath: './/a[1]/text()'
-    url_xpath: './/a[1]/@href'
-    content_xpath: 'normalize-space(.//small)'
-    shortcut: liio
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: liiofindia
+  #   engine: xpath
+  #   search_url: http://www.liiofindia.org/cgi-bin/sinosrch.cgi?meta=/liiofindia&query={query}&method=auto&mask_world=:liiofindia:&mask_path=+
+  #   results_xpath: '//li/p'
+  #   title_xpath: './/a[1]/text()'
+  #   url_xpath: './/a[1]/@href'
+  #   content_xpath: 'normalize-space(.//small)'
+  #   shortcut: liio
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: oxfordlaw
-    engine: xpath
-    search_url: https://blogs.law.ox.ac.uk/search-law/{query}
-    results_xpath: '//div[contains(@class, "featured--content-text")]'
-    title_xpath: './/h2[contains(@class, "paragraph-title")]/span/text()'
-    url_xpath: './/h2[contains(@class, "paragraph-title")]/ancestor::div[contains(@class, "featured")]/preceding-sibling::a[1]/@href'
-    content_xpath: './/div[contains(@class,"field--name-field-feature-box-body")]/text()'
-    published_date_xpath: './/div[contains(@class,"field--name-field-posted")]//time/text()'
-    author_xpath: './/div[contains(@class,"field--name-field-external-authors")]//div/text()'
-    shortcut: oxlaw
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: oxfordlaw
+  #   engine: xpath
+  #   search_url: https://blogs.law.ox.ac.uk/search-law/{query}
+  #   results_xpath: '//div[contains(@class, "featured--content-text")]'
+  #   title_xpath: './/h2[contains(@class, "paragraph-title")]/span/text()'
+  #   url_xpath: './/h2[contains(@class, "paragraph-title")]/ancestor::div[contains(@class, "featured")]/preceding-sibling::a[1]/@href'
+  #   content_xpath: './/div[contains(@class,"field--name-field-feature-box-body")]/text()'
+  #   published_date_xpath: './/div[contains(@class,"field--name-field-posted")]//time/text()'
+  #   author_xpath: './/div[contains(@class,"field--name-field-external-authors")]//div/text()'
+  #   shortcut: oxlaw
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: peacepalace
-    engine: xpath
-    search_url: https://peacepalacelibrary.nl/website-search?query={query}
-    results_xpath: '//article[contains(@class, "node--type-publication")]'
-    title_xpath: './/h3//span/text()'
-    url_xpath: './/a/@href'
-    content_xpath: './/div[contains(@class,"node__content")]/text()'
-    thumbnail_xpath: './/img/@src'
-    shortcut: ppl
-    timeout: 20.0
-    paging: false
-    disabled: false
+  # - name: peacepalace
+  #   engine: xpath
+  #   search_url: https://peacepalacelibrary.nl/website-search?query={query}
+  #   results_xpath: '//article[contains(@class, "node--type-publication")]'
+  #   title_xpath: './/h3//span/text()'
+  #   url_xpath: './/a/@href'
+  #   content_xpath: './/div[contains(@class,"node__content")]/text()'
+  #   thumbnail_xpath: './/img/@src'
+  #   shortcut: ppl
+  #   timeout: 20.0
+  #   paging: false
+  #   disabled: false
 
-  - name: wto
-    engine: xpath
-    search_url: https://www.wto.org/search/search_e.aspx?search=basic&searchText={query}&method=pagination&pag=0&roles=,public,
-    results_xpath: '//li[h3/a[contains(@href, "wto.org")]]'
-    title_xpath: './/h3/a/text()'
-    url_xpath: './/h3/a/@href'
-    content_xpath: './/p/text()'
-    published_date_xpath: './/span[contains(@class, "text-muted")]/text()'
-    shortcut: wto
-    paging: true
-    disabled: false
-    timeout: 20.0
+  # - name: wto
+  #   engine: xpath
+  #   search_url: https://www.wto.org/search/search_e.aspx?search=basic&searchText={query}&method=pagination&pag=0&roles=,public,
+  #   results_xpath: '//li[h3/a[contains(@href, "wto.org")]]'
+  #   title_xpath: './/h3/a/text()'
+  #   url_xpath: './/h3/a/@href'
+  #   content_xpath: './/p/text()'
+  #   published_date_xpath: './/span[contains(@class, "text-muted")]/text()'
+  #   shortcut: wto
+  #   paging: true
+  #   disabled: false
+  #   timeout: 20.0
 
-  - name: itlos
-    engine: xpath
-    search_url: https://itlos.org/en/main/ke-search/?id=958&tx_kesearch_pi1%5Bsword%5D={query}
-    results_xpath: '//div[contains(@class, "result-list-item")]'
-    title_xpath: './/span[@class="result-title"]/a/text()'
-    url_xpath: './/span[@class="result-title"]/a/@href'
-    content_xpath: './/span[@class="result-teaser"]/text()'
-    published_date_xpath: ''
-    shortcut: itlos
-    paging: false
-    disabled: false
-    timeout: 20.0
+  # - name: itlos
+  #   engine: xpath
+  #   search_url: https://itlos.org/en/main/ke-search/?id=958&tx_kesearch_pi1%5Bsword%5D={query}
+  #   results_xpath: '//div[contains(@class, "result-list-item")]'
+  #   title_xpath: './/span[@class="result-title"]/a/text()'
+  #   url_xpath: './/span[@class="result-title"]/a/@href'
+  #   content_xpath: './/span[@class="result-teaser"]/text()'
+  #   published_date_xpath: ''
+  #   shortcut: itlos
+  #   paging: false
+  #   disabled: false
+  #   timeout: 20.0
 
-  - name: bailii
-    engine: xpath
-    search_url: https://www.bailii.org/cgi-bin/lucy_search_1.cgi?query=(supreme)%20AND%20(court)&results=200&method=boolean&sort=rank&mask_path=/&highlight=1
-    results_xpath: '//li[p[a[contains(@href, "/cgi-bin/format.cgi")]]]'
-    title_xpath: './/a[contains(@href, "/cgi-bin/format.cgi")]/text()'
-    url_xpath: './/a[contains(@href, "/cgi-bin/format.cgi")]/@href'
-    content_xpath: './/small/text()'
-    published_date_xpath: ''
-    shortcut: bailii
-    paging: false
-    disabled: false
-    timeout: 20.0
+  # - name: bailii
+  #   engine: xpath
+  #   search_url: https://www.bailii.org/cgi-bin/lucy_search_1.cgi?query=(supreme)%20AND%20(court)&results=200&method=boolean&sort=rank&mask_path=/&highlight=1
+  #   results_xpath: '//li[p[a[contains(@href, "/cgi-bin/format.cgi")]]]'
+  #   title_xpath: './/a[contains(@href, "/cgi-bin/format.cgi")]/text()'
+  #   url_xpath: './/a[contains(@href, "/cgi-bin/format.cgi")]/@href'
+  #   content_xpath: './/small/text()'
+  #   published_date_xpath: ''
+  #   shortcut: bailii
+  #   paging: false
+  #   disabled: false
+  #   timeout: 20.0
 
   #########################################################
   
@@ -3293,42 +3293,42 @@ engines:
   #   categories: [law]
   #   shortcut: ipl
 
-  - name: bar and bench
-    engine: xpath
-    paging: false
-    search_url: https://www.barandbench.com/search?q={query}
-    results_xpath: '//div[@class="list-component-m_one-col-border-default__19mC9"]'
-    title_xpath: './/div[@class="arrow-component arr--headline "]//h4'
-    url_xpath: './/div[@class="arrow-component arr--headline "]//a/@href'
-    content_xpath: './/div[@class="p-alt arr--sub-headline arrow-component  subheadline-m_subheadline__3fd7z subheadline-m_dark__28u00"]' 
-    disabled: false
-    categories: [law]
-    shortcut: beer
+  # - name: bar and bench
+  #   engine: xpath
+  #   paging: false
+  #   search_url: https://www.barandbench.com/search?q={query}
+  #   results_xpath: '//div[@class="list-component-m_one-col-border-default__19mC9"]'
+  #   title_xpath: './/div[@class="arrow-component arr--headline "]//h4'
+  #   url_xpath: './/div[@class="arrow-component arr--headline "]//a/@href'
+  #   content_xpath: './/div[@class="p-alt arr--sub-headline arrow-component  subheadline-m_subheadline__3fd7z subheadline-m_dark__28u00"]' 
+  #   disabled: false
+  #   categories: [law]
+  #   shortcut: beer
  
-  - name: live law
-    engine: xpath
-    paging: true
-    search_url: https://www.livelaw.in/gsearch?q={query}
-    results_xpath: '//div[@class="gsc-webResult gsc-result"]'
-    title_xpath: './/div[@class="gs-title"]//a'
-    url_xpath: './/div[@class="gs-title"]//a/@href'
-    content_xpath: './/div[@class="gs-bidi-start-align gs-snippet"]' 
-    disabled: false
-    categories: [law]
-    shortcut: llc
+  # - name: live law
+  #   engine: xpath
+  #   paging: true
+  #   search_url: https://www.livelaw.in/gsearch?q={query}
+  #   results_xpath: '//div[@class="gsc-webResult gsc-result"]'
+  #   title_xpath: './/div[@class="gs-title"]//a'
+  #   url_xpath: './/div[@class="gs-title"]//a/@href'
+  #   content_xpath: './/div[@class="gs-bidi-start-align gs-snippet"]' 
+  #   disabled: false
+  #   categories: [law]
+  #   shortcut: llc
  
-  - name: reserve bank of india
-    engine: xpath
-    paging: true
-    search_url: https://website.rbi.org.in/web/rbi/search?q={query}&orderBy=relevance&start={pageno}
-    results_xpath: '//div[@class="Search-result-row-each"]'
-    title_xpath: './/div[@class="Search-result-description"]//a'
-    url_xpath: './/div[@class="Search-result-description"]//a/@href'
-    content_xpath: './/div[@class="tooltip-content search-result-content"]'
-    page_size: 10
-    disabled: false
-    categories: [law]
-    shortcut: rbi
+  # - name: reserve bank of india
+  #   engine: xpath
+  #   paging: true
+  #   search_url: https://website.rbi.org.in/web/rbi/search?q={query}&orderBy=relevance&start={pageno}
+  #   results_xpath: '//div[@class="Search-result-row-each"]'
+  #   title_xpath: './/div[@class="Search-result-description"]//a'
+  #   url_xpath: './/div[@class="Search-result-description"]//a/@href'
+  #   content_xpath: './/div[@class="tooltip-content search-result-content"]'
+  #   page_size: 10
+  #   disabled: false
+  #   categories: [law]
+  #   shortcut: rbi
 
   # - name: et kegal
   #   engine: xpath
